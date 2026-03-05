@@ -1,0 +1,11 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes: []
+  m_configObjects:
+    com.htc.upm.wave.xrsdk.xrsettings: {fileID: 11400000, guid: 687bd65da3d29d848bd112b51ec2c221, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 2ed415231f4858a40b624a8e8ddbec5a, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 4e63cffc418cb4d418e767820b3d34cf, type: 2}
